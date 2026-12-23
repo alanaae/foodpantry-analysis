@@ -1,6 +1,8 @@
 # atlanta-food-pantry-service-gap-analysis
 An independent research project investigating food pantry accessibility, community needs, resource distribution, and potential nonprofit service gaps across Atlanta.
+
 Atlanta Food Pantry Service Gap Analysis
+
 Project Overview
 
 This independent research project examines the accessibility and availability of food pantry services across Atlanta to identify potential gaps between community needs and existing nonprofit resources.
