@@ -27,3 +27,14 @@ Research Scope
 Project Status
 
 In progress
+
+## Research Questions
+Primary question
+Are existing food pantry services adequately accessible to communities experiencing food insecurity across Atlanta?
+Secondary questions
+1. Which areas of Atlanta demonstrate the greatest potential need for food assistance?
+2. How are food pantries geographically distributed across these areas?
+3. Are food pantries accessible to individuals without personal vehicles?
+4. Do operating hours create potential barriers for working individuals and families?
+5. Which communities appear to have gaps in food pantry accessibility?
+6. What strategic improvements could nonprofit organizations make to address these gaps?
