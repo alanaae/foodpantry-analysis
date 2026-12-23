@@ -3,35 +3,36 @@ An independent research project investigating food pantry accessibility, communi
 
 ## Atlanta Food Pantry Service Gap Analysis
 
-# Project Overview
+### Project Overview
 
 This independent research project examines the accessibility and availability of food pantry services across Atlanta to identify potential gaps between community needs and existing nonprofit resources.
 
-# Research Motivation
+### Research Motivation
 
 Through my volunteer experience at food pantries, I developed an interest in understanding how nonprofit organizations distribute resources and serve their communities. This project combines my interests in business analysis, research, and community service.
 
-# Problem Statement
+### Problem Statement
 
 Individuals experiencing food insecurity may face barriers to accessing food assistance, including transportation limitations, geographic distance, and restricted operating hours. This project investigates whether existing food pantry services align with community needs.
 
-# Research Objective
+### Research Objective
 
 To identify potential service gaps through data collection and analysis and develop practical recommendations to improve food assistance accessibility.
 
-# Research Scope
+### Research Scope
 - Geographic area: City of Atlanta
 - Organizations: Food pantries and nonprofit food assistance providers
 - Focus: Accessibility, transportation, operating hours, and community needs
 
-# Project Status
-
-In progress
+### Project Status
+> [!NOTE]
+> In progress
 
 ## Research Questions
-Primary question
-Are existing food pantry services adequately accessible to communities experiencing food insecurity across Atlanta?
-Secondary questions
+**Primary question** 
+1. Are existing food pantry services adequately accessible to communities experiencing food insecurity across Atlanta?
+   
+**Secondary questions** 
 1. Which areas of Atlanta demonstrate the greatest potential need for food assistance?
 2. How are food pantries geographically distributed across these areas?
 3. Are food pantries accessible to individuals without personal vehicles?
